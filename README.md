@@ -139,7 +139,7 @@ Most coaches and solopreneurs pay **$200-500/month** for tools like HubSpot, Act
 ```bash
 # Clone the repository
 git clone https://github.com/krishna-build/claude-coach-kit.git
-cd coachkit
+cd claude-coach-kit
 
 # Install dependencies
 npm install
